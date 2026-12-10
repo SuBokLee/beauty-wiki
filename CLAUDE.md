@@ -14,7 +14,7 @@ beauty-wiki/
   ├── .claude/skills/           wiki-ingest · wiki-query · wiki-lint 스킬
   ├── raw/                      원본. 읽기 전용
   │     ├── meetings/           회의록: 킥오프·타깃 라인업·가격 채널·바이어 미팅·팝업 콘셉트
-  │     ├── emails/             메일: 본부장 지시·마켓플레이스 입점 조건·성분 라벨 규정 등
+  │     ├── emails/             메일: 본부장님 지시·마켓플레이스 입점 조건·성분 라벨 규정 등
   │     ├── surveys/            현지 소비자 설문 결과
   │     ├── messenger/          출시 준비 채널 대화
   │     ├── documents/          시장 조사 보고서·경쟁 브랜드 비교·인플루언서 대행사 제안서 PDF
