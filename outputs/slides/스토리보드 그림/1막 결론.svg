@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 326" font-family="'Noto Sans KR','Malgun Gothic',sans-serif"><rect width="1000" height="326" fill="#fff"/>
+<text x="5" y="25" font-size="19" font-weight="700" fill="#1A1A17">1장</text><svg x="5" y="34" width="480" height="270" viewBox="0 0 480 270"><rect width="480" height="270" fill="#EFE7D4"/>
+<rect x="0" y="0" width="250" height="270" fill="#B9B4A4"/>
+<text x="125" y="141" font-size="16" fill="#1A1A17" font-weight="700" text-anchor="middle">고객 사진</text>
+<rect x="250" y="0" width="230" height="270" fill="#2E4A2A"/>
+<text x="272" y="100" font-size="30" fill="#E89CB1" font-weight="800" text-anchor="start">랩시카</text>
+<text x="272" y="138" font-size="30" fill="#E89CB1" font-weight="800" text-anchor="start">미국 진출</text>
+<text x="272" y="176" font-size="30" fill="#E89CB1" font-weight="800" text-anchor="start">전략</text>
+<rect x="0.5" y="0.5" width="479" height="269" fill="none" stroke="#1A1A17"/></svg>
+<text x="515" y="25" font-size="19" font-weight="700" fill="#1A1A17">2장</text><svg x="515" y="34" width="480" height="270" viewBox="0 0 480 270"><rect width="480" height="270" fill="#EFE7D4"/>
+<text x="24" y="42" font-size="22" fill="#2E4A2A" font-weight="800" text-anchor="start">정한 것은 셋,</text>
+<text x="24" y="70" font-size="22" fill="#2E4A2A" font-weight="800" text-anchor="start">오늘 정할 것도 셋입니다</text>
+<rect x="0" y="96" width="157" height="74" fill="#2E4A2A"/>
+<text x="78" y="139" font-size="16" fill="#EFE7D4" font-weight="700" text-anchor="middle">타깃</text>
+<rect x="160" y="96" width="157" height="74" fill="#2E4A2A"/>
+<text x="238" y="139" font-size="16" fill="#EFE7D4" font-weight="700" text-anchor="middle">라인업</text>
+<rect x="320" y="96" width="157" height="74" fill="#2E4A2A"/>
+<text x="398" y="139" font-size="16" fill="#EFE7D4" font-weight="700" text-anchor="middle">채널</text>
+<rect x="0" y="173" width="157" height="74" fill="#E89CB1"/>
+<text x="78" y="216" font-size="16" fill="#1A1A17" font-weight="700" text-anchor="middle">출시일</text>
+<rect x="160" y="173" width="157" height="74" fill="#E89CB1"/>
+<text x="238" y="216" font-size="16" fill="#1A1A17" font-weight="700" text-anchor="middle">세럼 가격</text>
+<rect x="320" y="173" width="157" height="74" fill="#E89CB1"/>
+<text x="398" y="216" font-size="16" fill="#1A1A17" font-weight="700" text-anchor="middle">예산</text>
+<rect x="0.5" y="0.5" width="479" height="269" fill="none" stroke="#1A1A17"/></svg>
+</svg>
