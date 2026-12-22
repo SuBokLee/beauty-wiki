@@ -1,0 +1,21 @@
+:root{--ink:#22332A;--soft:#4B5C51;--paper:#F7F8F4;--sage:#E1E9DB;--green:#4F7350;--clay:#A84A24;--clayl:#F6E4DA;--line:#C6D1C0}
+section{padding:112px 128px 160px;background:#F7F8F4;color:#22332A;font-family:'Noto Sans KR','Malgun Gothic',Arial,sans-serif;word-break:keep-all;line-height:1.45;font-size:28px}
+h2{margin:0 0 56px;font-size:56px;font-weight:700;line-height:1.25;letter-spacing:-1px}
+h3{margin:0;font-size:36px;font-weight:700;line-height:1.3}
+p{margin:0;font-size:28px}
+.source{position:absolute;left:128px;bottom:56px;width:1664px;font-size:24px;color:#4B5C51}
+.soft{color:#4B5C51}
+.ok{color:#3F6341;font-weight:700}
+.open{color:#A84A24;font-weight:700}
+table{width:1664px;border-collapse:collapse;font-size:28px}
+th{text-align:left;font-weight:600;font-size:24px;color:#4B5C51;padding:12px 24px 12px 0;border-bottom:2px solid #22332A}
+td{text-align:left;padding:22px 24px 22px 0;border-bottom:1px solid #C6D1C0;vertical-align:middle}
+.row{display:flex;gap:40px}
+.card{flex:1;box-sizing:border-box;background:#E1E9DB;border-radius:16px;padding:40px}
+.note{box-sizing:border-box;width:1664px;margin-top:40px;background:#F6E4DA;border-radius:16px;padding:28px 36px}
+.big{font-size:120px;font-weight:800;line-height:1.1;color:#4F7350;letter-spacing:-3px}
+.mid{font-size:56px;font-weight:800;line-height:1.2}
+.dark{background:#22332A;color:#F7F8F4}
+.dark .source{color:#C6D1C0}
+.roomy{font-size:32px}
+.roomy td{padding:26px 24px 26px 0}

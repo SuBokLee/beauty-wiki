@@ -1,0 +1,14 @@
+section{padding:96px 128px 140px;background:#EAF0EC;color:#243B30;font-family:'IBM Plex Sans KR','Malgun Gothic',Arial,sans-serif;word-break:keep-all;line-height:1.5;font-size:28px}
+h1,h2,h3{font-family:'Gowun Dodum','Malgun Gothic',Arial,sans-serif;font-weight:400;margin:0}
+h2{font-size:68px;line-height:1.28;letter-spacing:-2px}
+h3{font-size:44px;line-height:1.3;letter-spacing:-1px}
+p{margin:0;font-size:28px}
+.num{font-family:'Gowun Dodum','Malgun Gothic',Arial,sans-serif;font-size:120px;line-height:1.05;letter-spacing:-4px}
+.source{position:absolute;left:128px;bottom:48px;width:1664px;font-size:24px;color:#4A6155}
+.calm{color:#32593F;font-weight:600}
+.flush{color:#B42F4C;font-weight:600}
+.disc{border-radius:50%;box-sizing:border-box;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;background:#3F6650;color:#F8FBF9}
+.disc.hot{background:#C23B57}
+.night{background:#243B30;color:#F8FBF9}
+.night .source{color:#C3D2C6}
+h3.flush,h3.calm{font-weight:400}
